@@ -1,0 +1,29 @@
+{
+  "format_version": "1.12",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "kaleidoscope_doll:doll_machine"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "aaa",
+      "aba",
+      "aca"
+    ],
+    "key": {
+      "a": {
+        "item": "minecraft:copper_ingot"
+      },
+      "b": {
+        "item": "minecraft:jukebox"
+      },
+      "c": {
+        "item": "minecraft:oxidized_copper"
+      }
+    },
+    "result": {
+      "item": "kaleidoscope_doll:doll_machine",
+      "data": 1
+    }
+  }
+}

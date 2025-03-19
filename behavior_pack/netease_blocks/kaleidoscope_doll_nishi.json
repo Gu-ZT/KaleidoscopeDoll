@@ -1,0 +1,54 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:block": {
+    "components": {
+      "minecraft:block_light_absorption": {
+        "value": 0
+      },
+      "minecraft:block_light_emission": {
+        "emission": 0
+      },
+      "netease:aabb": {
+        "clip": {
+          "max": [
+            0.875,
+            0.75,
+            0.875
+          ],
+          "min": [
+            0.125,
+            0,
+            0.125
+          ]
+        },
+        "collision": {
+          "max": [
+            0.9,
+            0.9,
+            0.9
+          ],
+          "min": [
+            0.7,
+            0.1,
+            0.1
+          ]
+        }
+      },
+      "netease:face_directional": {
+        "type": "direction"
+      },
+      "netease:no_crop_face_block": {
+      },
+      "netease:render_layer": {
+        "value": "blend"
+      },
+      "netease:solid": {
+        "value": false
+      }
+    },
+    "description": {
+      "identifier": "kaleidoscope_doll:nishi",
+      "register_to_creative_menu": true
+    }
+  }
+}

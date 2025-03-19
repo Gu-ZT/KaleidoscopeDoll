@@ -1,0 +1,204 @@
+{
+  "resource_pack_name": "kaleidoscope_doll",
+  "texture_data": {
+    "kaleidoscope_doll:doll_machine": {
+      "textures": "textures/blocks/kaleidoscope_doll/doll_machine"
+    },
+    "kaleidoscope_doll:doll_gift_box": {
+      "textures": "textures/blocks/kaleidoscope_doll/doll_gift_box"
+    },
+    "kaleidoscope_doll:baomao": {
+      "textures": "textures/blocks/kaleidoscope_doll/baomao"
+    },
+    "kaleidoscope_doll:beijixiong": {
+      "textures": "textures/blocks/kaleidoscope_doll/beijixiong"
+    },
+    "kaleidoscope_doll:bingkulou": {
+      "textures": "textures/blocks/kaleidoscope_doll/bingkulou"
+    },
+    "kaleidoscope_doll:chizushou": {
+      "textures": "textures/blocks/kaleidoscope_doll/chizushou"
+    },
+    "kaleidoscope_doll:diaolingkulou": {
+      "textures": "textures/blocks/kaleidoscope_doll/diaolingkulou"
+    },
+    "kaleidoscope_doll:dongxuezhizhu": {
+      "textures": "textures/blocks/kaleidoscope_doll/dongxuezhizhu"
+    },
+    "kaleidoscope_doll:ehun": {
+      "textures": "textures/blocks/kaleidoscope_doll/ehun"
+    },
+    "kaleidoscope_doll:gougou": {
+      "textures": "textures/blocks/kaleidoscope_doll/gougou"
+    },
+    "kaleidoscope_doll:haigui": {
+      "textures": "textures/blocks/kaleidoscope_doll/haigui"
+    },
+    "kaleidoscope_doll:haitun": {
+      "textures": "textures/blocks/kaleidoscope_doll/haitun"
+    },
+    "kaleidoscope_doll:hetun": {
+      "textures": "textures/blocks/kaleidoscope_doll/hetun"
+    },
+    "kaleidoscope_doll:huanmozhe": {
+      "textures": "textures/blocks/kaleidoscope_doll/huanmozhe"
+    },
+    "kaleidoscope_doll:huanshushi": {
+      "textures": "textures/blocks/kaleidoscope_doll/huanshushi"
+    },
+    "kaleidoscope_doll:huanyi": {
+      "textures": "textures/blocks/kaleidoscope_doll/huanyi"
+    },
+    "kaleidoscope_doll:huli": {
+      "textures": "textures/blocks/kaleidoscope_doll/huli"
+    },
+    "kaleidoscope_doll:jiangshi": {
+      "textures": "textures/blocks/kaleidoscope_doll/jiangshi"
+    },
+    "kaleidoscope_doll:jiangshicunmin": {
+      "textures": "textures/blocks/kaleidoscope_doll/jiangshicunmin"
+    },
+    "kaleidoscope_doll:jiangshiyouzhu": {
+      "textures": "textures/blocks/kaleidoscope_doll/jiangshiyouzhu"
+    },
+    "kaleidoscope_doll:jiangshizhuling": {
+      "textures": "textures/blocks/kaleidoscope_doll/jiangshizhuling"
+    },
+    "kaleidoscope_doll:jianshouzhe": {
+      "textures": "textures/blocks/kaleidoscope_doll/jianshouzhe"
+    },
+    "kaleidoscope_doll:jielueshou": {
+      "textures": "textures/blocks/kaleidoscope_doll/jielueshou"
+    },
+    "kaleidoscope_doll:jiji": {
+      "textures": "textures/blocks/kaleidoscope_doll/jiji"
+    },
+    "kaleidoscope_doll:kuangfengren": {
+      "textures": "textures/blocks/kaleidoscope_doll/kuangfengren"
+    },
+    "kaleidoscope_doll:kulipa": {
+      "textures": "textures/blocks/kaleidoscope_doll/kulipa"
+    },
+    "kaleidoscope_doll:kulou": {
+      "textures": "textures/blocks/kaleidoscope_doll/kulou"
+    },
+    "kaleidoscope_doll:lueduozhe": {
+      "textures": "textures/blocks/kaleidoscope_doll/lueduozhe"
+    },
+    "kaleidoscope_doll:luotuo": {
+      "textures": "textures/blocks/kaleidoscope_doll/luotuo"
+    },
+    "kaleidoscope_doll:luzi": {
+      "textures": "textures/blocks/kaleidoscope_doll/luzi"
+    },
+    "kaleidoscope_doll:lyr": {
+      "textures": "textures/blocks/kaleidoscope_doll/lyr"
+    },
+    "kaleidoscope_doll:maer": {
+      "textures": "textures/blocks/kaleidoscope_doll/maer"
+    },
+    "kaleidoscope_doll:maomao": {
+      "textures": "textures/blocks/kaleidoscope_doll/maomao"
+    },
+    "kaleidoscope_doll:meixiyuan": {
+      "textures": "textures/blocks/kaleidoscope_doll/meixiyuan"
+    },
+    "kaleidoscope_doll:mianyang": {
+      "textures": "textures/blocks/kaleidoscope_doll/mianyang"
+    },
+    "kaleidoscope_doll:mifeng": {
+      "textures": "textures/blocks/kaleidoscope_doll/mifeng"
+    },
+    "kaleidoscope_doll:mogu": {
+      "textures": "textures/blocks/kaleidoscope_doll/mogu"
+    },
+    "kaleidoscope_doll:myr": {
+      "textures": "textures/blocks/kaleidoscope_doll/myr"
+    },
+    "kaleidoscope_doll:naogui": {
+      "textures": "textures/blocks/kaleidoscope_doll/naogui"
+    },
+    "kaleidoscope_doll:nishi": {
+      "textures": "textures/blocks/kaleidoscope_doll/nishi"
+    },
+    "kaleidoscope_doll:niuniu": {
+      "textures": "textures/blocks/kaleidoscope_doll/niuniu"
+    },
+    "kaleidoscope_doll:nvwu": {
+      "textures": "textures/blocks/kaleidoscope_doll/nvwu"
+    },
+    "kaleidoscope_doll:zhizhu": {
+      "textures": "textures/blocks/kaleidoscope_doll/zhizhu"
+    },
+    "kaleidoscope_doll:qianyingbei": {
+      "textures": "textures/blocks/kaleidoscope_doll/qianyingbei"
+    },
+    "kaleidoscope_doll:qiuyu": {
+      "textures": "textures/blocks/kaleidoscope_doll/qiuyu"
+    },
+    "kaleidoscope_doll:shanyang": {
+      "textures": "textures/blocks/kaleidoscope_doll/shanyang"
+    },
+    "kaleidoscope_doll:shike": {
+      "textures": "textures/blocks/kaleidoscope_doll/shike"
+    },
+    "kaleidoscope_doll:shilaimu": {
+      "textures": "textures/blocks/kaleidoscope_doll/shilaimu"
+    },
+    "kaleidoscope_doll:shouweizhe": {
+      "textures": "textures/blocks/kaleidoscope_doll/shouweizhe"
+    },
+    "kaleidoscope_doll:tiekuilei": {
+      "textures": "textures/blocks/kaleidoscope_doll/tiekuilei"
+    },
+    "kaleidoscope_doll:tuzi": {
+      "textures": "textures/blocks/kaleidoscope_doll/tuzi"
+    },
+    "kaleidoscope_doll:weidaoshi": {
+      "textures": "textures/blocks/kaleidoscope_doll/weidaoshi"
+    },
+    "kaleidoscope_doll:xingshangyangtuo": {
+      "textures": "textures/blocks/kaleidoscope_doll/xingshangyangtuo"
+    },
+    "kaleidoscope_doll:xiongmao": {
+      "textures": "textures/blocks/kaleidoscope_doll/xiongmao"
+    },
+    "kaleidoscope_doll:xuekuilei": {
+      "textures": "textures/blocks/kaleidoscope_doll/xuekuilei"
+    },
+    "kaleidoscope_doll:yangtuo": {
+      "textures": "textures/blocks/kaleidoscope_doll/yangtuo"
+    },
+    "kaleidoscope_doll:yanjiangguai": {
+      "textures": "textures/blocks/kaleidoscope_doll/yanjiangguai"
+    },
+    "kaleidoscope_doll:yingwu": {
+      "textures": "textures/blocks/kaleidoscope_doll/yingwu"
+    },
+    "kaleidoscope_doll:youyu": {
+      "textures": "textures/blocks/kaleidoscope_doll/youyu"
+    },
+    "kaleidoscope_doll:youzhu": {
+      "textures": "textures/blocks/kaleidoscope_doll/youzhu"
+    },
+    "kaleidoscope_doll:ysbb": {
+      "textures": "textures/blocks/kaleidoscope_doll/ysbb"
+    },
+    "kaleidoscope_doll:yuangushouweizhe": {
+      "textures": "textures/blocks/kaleidoscope_doll/yuangushouweizhe"
+    },
+    "kaleidoscope_doll:yueling": {
+      "textures": "textures/blocks/kaleidoscope_doll/yueling"
+    },
+    "kaleidoscope_doll:zhaohai": {
+      "textures": "textures/blocks/kaleidoscope_doll/zhaohai"
+    },
+    "kaleidoscope_doll:zhuling": {
+      "textures": "textures/blocks/kaleidoscope_doll/zhuling"
+    },
+    "kaleidoscope_doll:zhuzhu": {
+      "textures": "textures/blocks/kaleidoscope_doll/zhuzhu"
+    }
+  },
+  "texture_name": "atlas.terrain"
+}

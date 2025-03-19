@@ -1,0 +1,12 @@
+{
+  "kaleidoscope_doll.block.duck_toy": {
+    "category": "block",
+    "sounds": [
+      {
+        "name": "sounds/kaleidoscope_doll/block/duck_toy",
+        "volume": 1,
+        "load_on_low_memory": true
+      }
+    ]
+  }
+}

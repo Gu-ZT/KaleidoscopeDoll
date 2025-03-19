@@ -1,0 +1,324 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:shike",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:huanyi",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:maer",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:gougou",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:xiongmao",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:dongxuezhizuo",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:zhuling",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:naogui",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:yangtuo",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:dongxuezhizhu",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:zhuzhu",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:tiekuilei",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:yueling",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:meixiyuan",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:maomao",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:kulipa",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:youyu",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:qiuyu",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:weidaoshi",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:luotuo",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:huli",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:yingwu",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:kulou",
+          "weight": 1
+        }, {
+          "functions": [
+            {
+              "function": "set_count",
+              "count": {
+                "max": 1,
+                "min": 1
+              }
+            }
+          ],
+          "type": "item",
+          "name": "kaleidoscope_doll:faguangyouyu",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "random_sequence": "kaleidoscope_doll:blocks/purple_doll_gift_box"
+}

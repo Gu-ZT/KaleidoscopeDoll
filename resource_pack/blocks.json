@@ -1,0 +1,357 @@
+{
+  "format_version": [
+    1,
+    1,
+    0
+  ],
+  "kaleidoscope_doll:doll_machine": {
+    "netease_model": "kaleidoscope_doll:doll_machine",
+    "sound": "normal",
+    "textures": "kaleidoscope_doll:doll_machine"
+  },
+  "kaleidoscope_doll:purple_doll_gift_box": {
+    "netease_model": "kaleidoscope_doll:purple_doll_gift_box",
+    "sound": "normal",
+    "textures": "kaleidoscope_doll:doll_gift_box"
+  },
+  "kaleidoscope_doll:green_doll_gift_box": {
+    "netease_model": "kaleidoscope_doll:green_doll_gift_box",
+    "sound": "normal",
+    "textures": "kaleidoscope_doll:doll_gift_box"
+  },
+  "kaleidoscope_doll:yellow_doll_gift_box": {
+    "netease_model": "kaleidoscope_doll:yellow_doll_gift_box",
+    "sound": "normal",
+    "textures": "kaleidoscope_doll:doll_gift_box"
+  },
+  "kaleidoscope_doll:ysbb": {
+    "netease_model": "kaleidoscope_doll:ysbb",
+    "sound": "glass",
+    "textures": "kaleidoscope_doll:ysbb"
+  },
+  "kaleidoscope_doll:tartaric_acid": {
+    "netease_model": "kaleidoscope_doll:tartaric_acid",
+    "sound": "glass",
+    "textures": "kaleidoscope_doll:ysbb"
+  },
+  "kaleidoscope_doll:baomao": {
+    "netease_model": "kaleidoscope_doll:baomao",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:baomao"
+  },
+  "kaleidoscope_doll:beijixiong": {
+    "netease_model": "kaleidoscope_doll:beijixiong",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:beijixiong"
+  },
+  "kaleidoscope_doll:bingkulou": {
+    "netease_model": "kaleidoscope_doll:bingkulou",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:bingkulou"
+  },
+  "kaleidoscope_doll:chizushou": {
+    "netease_model": "kaleidoscope_doll:chizushou",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:chizushou"
+  },
+  "kaleidoscope_doll:diaolingkulou": {
+    "netease_model": "kaleidoscope_doll:diaolingkulou",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:diaolingkulou"
+  },
+  "kaleidoscope_doll:dongxuezhizhu": {
+    "netease_model": "kaleidoscope_doll:dongxuezhizhu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:dongxuezhizhu"
+  },
+  "kaleidoscope_doll:ehun": {
+    "netease_model": "kaleidoscope_doll:ehun",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:ehun"
+  },
+  "kaleidoscope_doll:faguangyouyu": {
+    "netease_model": "kaleidoscope_doll:faguangyouyu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:youyu"
+  },
+  "kaleidoscope_doll:gougou": {
+    "netease_model": "kaleidoscope_doll:gougou",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:gougou"
+  },
+  "kaleidoscope_doll:haigui": {
+    "netease_model": "kaleidoscope_doll:haigui",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:haigui"
+  },
+  "kaleidoscope_doll:haitun": {
+    "netease_model": "kaleidoscope_doll:haitun",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:haitun"
+  },
+  "kaleidoscope_doll:hetun": {
+    "netease_model": "kaleidoscope_doll:hetun",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:hetun"
+  },
+  "kaleidoscope_doll:huanmozhe": {
+    "netease_model": "kaleidoscope_doll:huanmozhe",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:huanmozhe"
+  },
+  "kaleidoscope_doll:huanshushi": {
+    "netease_model": "kaleidoscope_doll:huanshushi",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:huanshushi"
+  },
+  "kaleidoscope_doll:huanyi": {
+    "netease_model": "kaleidoscope_doll:huanyi",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:huanyi"
+  },
+  "kaleidoscope_doll:huli": {
+    "netease_model": "kaleidoscope_doll:huli",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:huli"
+  },
+  "kaleidoscope_doll:jiangshi": {
+    "netease_model": "kaleidoscope_doll:jiangshi",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:jiangshi"
+  },
+  "kaleidoscope_doll:jiangshicunmin": {
+    "netease_model": "kaleidoscope_doll:jiangshicunmin",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:jiangshicunmin"
+  },
+  "kaleidoscope_doll:jiangshiyouzhu": {
+    "netease_model": "kaleidoscope_doll:jiangshiyouzhu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:jiangshiyouzhu"
+  },
+  "kaleidoscope_doll:jiangshizhuling": {
+    "netease_model": "kaleidoscope_doll:jiangshizhuling",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:jiangshizhuling"
+  },
+  "kaleidoscope_doll:jianshouzhe": {
+    "netease_model": "kaleidoscope_doll:jianshouzhe",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:jianshouzhe"
+  },
+  "kaleidoscope_doll:jielueshou": {
+    "netease_model": "kaleidoscope_doll:jielueshou",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:jielueshou"
+  },
+  "kaleidoscope_doll:jiji": {
+    "netease_model": "kaleidoscope_doll:jiji",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:jiji"
+  },
+  "kaleidoscope_doll:kuangfengren": {
+    "netease_model": "kaleidoscope_doll:kuangfengren",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:kuangfengren"
+  },
+  "kaleidoscope_doll:kulipa": {
+    "netease_model": "kaleidoscope_doll:kulipa",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:kulipa"
+  },
+  "kaleidoscope_doll:kulou": {
+    "netease_model": "kaleidoscope_doll:kulou",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:kulou"
+  },
+  "kaleidoscope_doll:lueduozhe": {
+    "netease_model": "kaleidoscope_doll:lueduozhe",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:lueduozhe"
+  },
+  "kaleidoscope_doll:luotuo": {
+    "netease_model": "kaleidoscope_doll:luotuo",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:luotuo"
+  },
+  "kaleidoscope_doll:luzi": {
+    "netease_model": "kaleidoscope_doll:luzi",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:luzi"
+  },
+  "kaleidoscope_doll:lyr": {
+    "netease_model": "kaleidoscope_doll:lyr",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:lyr"
+  },
+  "kaleidoscope_doll:maer": {
+    "netease_model": "kaleidoscope_doll:maer",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:maer"
+  },
+  "kaleidoscope_doll:maomao": {
+    "netease_model": "kaleidoscope_doll:maomao",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:maomao"
+  },
+  "kaleidoscope_doll:meixiyuan": {
+    "netease_model": "kaleidoscope_doll:meixiyuan",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:meixiyuan"
+  },
+  "kaleidoscope_doll:mianyang": {
+    "netease_model": "kaleidoscope_doll:mianyang",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:mianyang"
+  },
+  "kaleidoscope_doll:mifeng": {
+    "netease_model": "kaleidoscope_doll:mifeng",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:mifeng"
+  },
+  "kaleidoscope_doll:mogu": {
+    "netease_model": "kaleidoscope_doll:mogu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:mogu"
+  },
+  "kaleidoscope_doll:myr": {
+    "netease_model": "kaleidoscope_doll:myr",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:myr"
+  },
+  "kaleidoscope_doll:naogui": {
+    "netease_model": "kaleidoscope_doll:naogui",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:naogui"
+  },
+  "kaleidoscope_doll:nishi": {
+    "netease_model": "kaleidoscope_doll:nishi",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:nishi"
+  },
+  "kaleidoscope_doll:niuniu": {
+    "netease_model": "kaleidoscope_doll:niuniu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:niuniu"
+  },
+  "kaleidoscope_doll:nvwu": {
+    "netease_model": "kaleidoscope_doll:nvwu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:nvwu"
+  },
+  "kaleidoscope_doll:zhizhu": {
+    "netease_model": "kaleidoscope_doll:zhizhu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:zhizhu"
+  },
+  "kaleidoscope_doll:qianyingbei": {
+    "netease_model": "kaleidoscope_doll:qianyingbei",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:qianyingbei"
+  },
+  "kaleidoscope_doll:qiuyu": {
+    "netease_model": "kaleidoscope_doll:qiuyu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:qiuyu"
+  },
+  "kaleidoscope_doll:shanyang": {
+    "netease_model": "kaleidoscope_doll:shanyang",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:shanyang"
+  },
+  "kaleidoscope_doll:shike": {
+    "netease_model": "kaleidoscope_doll:shike",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:shike"
+  },
+  "kaleidoscope_doll:shilaimu": {
+    "netease_model": "kaleidoscope_doll:shilaimu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:shilaimu"
+  },
+  "kaleidoscope_doll:shouweizhe": {
+    "netease_model": "kaleidoscope_doll:shouweizhe",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:shouweizhe"
+  },
+  "kaleidoscope_doll:tiekuilei": {
+    "netease_model": "kaleidoscope_doll:tiekuilei",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:tiekuilei"
+  },
+  "kaleidoscope_doll:tuzi": {
+    "netease_model": "kaleidoscope_doll:tuzi",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:tuzi"
+  },
+  "kaleidoscope_doll:weidaoshi": {
+    "netease_model": "kaleidoscope_doll:weidaoshi",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:weidaoshi"
+  },
+  "kaleidoscope_doll:xingshangyangtuo": {
+    "netease_model": "kaleidoscope_doll:xingshangyangtuo",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:xingshangyangtuo"
+  },
+  "kaleidoscope_doll:xiongmao": {
+    "netease_model": "kaleidoscope_doll:xiongmao",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:xiongmao"
+  },
+  "kaleidoscope_doll:xuekuilei": {
+    "netease_model": "kaleidoscope_doll:xuekuilei",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:xuekuilei"
+  },
+  "kaleidoscope_doll:yangtuo": {
+    "netease_model": "kaleidoscope_doll:yangtuo",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:yangtuo"
+  },
+  "kaleidoscope_doll:yanjianguai": {
+    "netease_model": "kaleidoscope_doll:yanjiangguai",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:yanjiangguai"
+  },
+  "kaleidoscope_doll:yingwu": {
+    "netease_model": "kaleidoscope_doll:yingwu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:yingwu"
+  },
+  "kaleidoscope_doll:youyu": {
+    "netease_model": "kaleidoscope_doll:youyu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:youyu"
+  },
+  "kaleidoscope_doll:youzhu": {
+    "netease_model": "kaleidoscope_doll:youzhu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:youzhu"
+  },
+  "kaleidoscope_doll:yuangushouweizhe": {
+    "netease_model": "kaleidoscope_doll:yuangushouweizhe",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:yuangushouweizhe"
+  },
+  "kaleidoscope_doll:yueling": {
+    "netease_model": "kaleidoscope_doll:yueling",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:yueling"
+  },
+  "kaleidoscope_doll:zhaohai": {
+    "netease_model": "kaleidoscope_doll:zhaohai",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:zhaohai"
+  },
+  "kaleidoscope_doll:zhuling": {
+    "netease_model": "kaleidoscope_doll:zhuling",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:zhuling"
+  },
+  "kaleidoscope_doll:zhuzhu": {
+    "netease_model": "kaleidoscope_doll:zhuzhu",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:zhuzhu"
+  }
+}
