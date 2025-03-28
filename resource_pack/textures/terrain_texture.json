@@ -4,6 +4,12 @@
     "kaleidoscope_doll:doll_machine": {
       "textures": "textures/blocks/kaleidoscope_doll/doll_machine"
     },
+    "kaleidoscope_doll:abert_cat": {
+      "textures": "textures/blocks/kaleidoscope_doll/abert_cat"
+    },
+    "kaleidoscope_doll:cr_019": {
+      "textures": "textures/blocks/kaleidoscope_doll/cr_019"
+    },
     "kaleidoscope_doll:doll_gift_box": {
       "textures": "textures/blocks/kaleidoscope_doll/doll_gift_box"
     },

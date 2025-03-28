@@ -31,8 +31,18 @@
   },
   "kaleidoscope_doll:tartaric_acid": {
     "netease_model": "kaleidoscope_doll:tartaric_acid",
-    "sound": "glass",
+    "sound": "cloth",
     "textures": "kaleidoscope_doll:ysbb"
+  },
+  "kaleidoscope_doll:cr_019": {
+    "netease_model": "kaleidoscope_doll:cr_019",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:cr_019"
+  },
+  "kaleidoscope_doll:abert_cat": {
+    "netease_model": "kaleidoscope_doll:abert_cat",
+    "sound": "cloth",
+    "textures": "kaleidoscope_doll:abert_cat"
   },
   "kaleidoscope_doll:baomao": {
     "netease_model": "kaleidoscope_doll:baomao",

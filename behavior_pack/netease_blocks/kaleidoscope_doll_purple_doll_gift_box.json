@@ -40,10 +40,8 @@
       "netease:face_directional": {
         "type": "direction"
       },
-      "netease:no_crop_face_block": {
-      },
       "netease:render_layer": {
-        "value": "blend"
+        "value": "alpha"
       },
       "netease:solid": {
         "value": false
